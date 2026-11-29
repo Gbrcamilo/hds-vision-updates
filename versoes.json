@@ -1,5 +1,12 @@
 [
   {
+    "versao": "1.8.1",
+    "arquivo": "hds-vision-1.8.1.exe",
+    "sha256": "bdf8312fae4eb0431454adee4dac7bcf3c9d952e9fd0437fb095badbb4615363",
+    "data": "2026-11-29 21:47",
+    "commit": "d9c497e"
+  },
+  {
     "versao": "1.8.0",
     "arquivo": "hds-vision-1.8.0.exe",
     "sha256": "71a128921851ba90b24fad34a31ea3535e66945389d7d2066034ecd8d1753ae6",
